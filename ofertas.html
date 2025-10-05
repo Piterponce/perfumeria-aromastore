@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofertas | AromaStore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-3xl font-bold text-pink-600">AromaStore</h1>
+      <nav>
+        <ul class="flex space-x-6 text-lg">
+          <li><a href="index.html" class="hover:text-pink-500">Inicio</a></li>
+          <li><a href="productos.html" class="hover:text-pink-500">Productos</a></li>
+          <li><a href="ofertas.html" class="text-pink-600 font-semibold">Ofertas</a></li>
+          <li><a href="acerca.html" class="hover:text-pink-500">Acerca de</a></li>
+          <li><a href="contacto.html" class="hover:text-pink-500">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección principal -->
+  <section class="text-center mt-10 mb-16">
+    <h2 class="text-4xl font-bold text-pink-600 mb-4">Ofertas Exclusivas</h2>
+    <p class="text-gray-600 mb-10">Aprovecha descuentos especiales en nuestras fragancias más populares.</p>
+
+    <!-- Video -->
+    <div class="flex justify-center mb-12">
+      <video controls class="rounded-lg shadow-lg w-3/4">
+        <source src="video/promo.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+      </video>
+    </div>
+
+    <!-- Grid de ofertas -->
+    <div class="max-w-7xl mx-auto grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 px-6">
+      
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="img/productos/Golden Rose.jpg" alt="Golden Rose" class="w-full h-64 object-cover">
+        <div class="p-4 text-center">
+          <h3 class="text-xl font-semibold">Golden Rose</h3>
+          <p class="text-gray-500">Antes <span class="line-through">$29.99</span></p>
+          <p class="text-pink-600 font-bold text-2xl">$19.99</p>
+          <button class="mt-3 bg-pink-600 text-white px-4 py-2 rounded hover:bg-pink-700 transition">Comprar</button>
+        </div>
+      </div>
+
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="img/productos/Dark Legend.jpg" alt="Dark Legend" class="w-full h-64 object-cover">
+        <div class="p-4 text-center">
+          <h3 class="text-xl font-semibold">Dark Legend</h3>
+          <p class="text-gray-500">Antes <span class="line-through">$49.99</span></p>
+          <p class="text-pink-600 font-bold text-2xl">$34.99</p>
+          <button class="mt-3 bg-pink-600 text-white px-4 py-2 rounded hover:bg-pink-700 transition">Comprar</button>
+        </div>
+      </div>
+
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="img/productos/Sweet Dream.jpg" alt="Sweet Dream" class="w-full h-64 object-cover">
+        <div class="p-4 text-center">
+          <h3 class="text-xl font-semibold">Sweet Dream</h3>
+          <p class="text-gray-500">Antes <span class="line-through">$69.99</span></p>
+          <p class="text-pink-600 font-bold text-2xl">$49.99</p>
+          <button class="mt-3 bg-pink-600 text-white px-4 py-2 rounded hover:bg-pink-700 transition">Comprar</button>
+        </div>
+      </div>
+
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="img/productos/Blue Spirit.jpg" alt="Blue Spirit" class="w-full h-64 object-cover">
+        <div class="p-4 text-center">
+          <h3 class="text-xl font-semibold">Blue Spirit</h3>
+          <p class="text-gray-500">Antes <span class="line-through">$19.99</span></p>
+          <p class="text-pink-600 font-bold text-2xl">$9.99</p>
+          <button class="mt-3 bg-pink-600 text-white px-4 py-2 rounded hover:bg-pink-700 transition">Comprar</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-10">
+    <p>© 2025 AromaStore - Todos los derechos reservados</p>
+    <p class="mt-2"><i class="fa fa-envelope"></i> contacto@aromastore.com | <i class="fa fa-phone"></i> +593 964013983</p>
+  </footer>
+</body>
+</html>

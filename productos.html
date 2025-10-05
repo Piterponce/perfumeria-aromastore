@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | AromaStore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-pink-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-3xl font-bold text-pink-600">AromaStore</h1>
+      <nav>
+        <ul class="flex space-x-6 text-lg">
+          <li><a href="index.html" class="hover:text-pink-500">Inicio</a></li>
+          <li><a href="productos.html" class="text-pink-600 font-semibold">Productos</a></li>
+          <li><a href="ofertas.html" class="hover:text-pink-500">Ofertas</a></li>
+          <li><a href="acerca.html" class="hover:text-pink-500">Acerca de</a></li>
+          <li><a href="contacto.html" class="hover:text-pink-500">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título -->
+  <section class="text-center mt-10">
+    <h2 class="text-4xl font-bold text-pink-600 mb-4">Catálogo de Perfumes</h2>
+    <p class="text-gray-600 mb-10">Explora nuestra colección de fragancias únicas y exclusivas para cada estilo y ocasión.</p>
+  </section>
+
+  <!-- Catálogo -->
+  <section class="max-w-7xl mx-auto px-6 pb-16">
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+      <script>
+        const productos = [
+          {nombre: "Elegance Men", desc: "Aroma intenso y sofisticado.", precio: 39.99, img: "Elegance Men.jpg"},
+          {nombre: "Rose Essence", desc: "Fragancia floral fresca con toques románticos.", precio: 49.99, img: "Rose Essence.png"},
+          {nombre: "Ocean Breeze", desc: "Perfume unisex con notas cítricas y refrescantes.", precio: 39.99, img: "Ocean Breeze.jpeg"},
+          {nombre: "Golden Rose", desc: "Fragancia floral con notas de jazmín y vainilla.", precio: 29.99, img: "Golden Rose.jpg"},
+          {nombre: "Black Night", desc: "Aroma intenso con toques de cuero y especias.", precio: 19.99, img: "Black Night.jpg"},
+          {nombre: "Fresh Citrus", desc: "Perfume unisex con esencia fresca de limón y menta.", precio: 59.99, img: "Fresh Citrus.jpg"},
+          {nombre: "Sweet Dream", desc: "Aroma dulce con toques de caramelo y frutos rojos.", precio: 69.99, img: "Sweet Dream.jpg"},
+          {nombre: "Royal Oud", desc: "Fragancia masculina con esencia de oud y ámbar.", precio: 89.99, img: "Royal Oud.jpg"},
+          {nombre: "Pure Essence", desc: "Aroma unisex con mezcla ligera de flores blancas.", precio: 29.99, img: "Pure Essence.jpg"},
+          {nombre: "Pink Blossom", desc: "Fragancia romántica con notas de rosa y peonía.", precio: 39.99, img: "Pink Blossom.jpg"},
+          {nombre: "Blue Spirit", desc: "Aroma marino fresco con notas amaderadas.", precio: 19.99, img: "Blue Spirit.jpg"},
+          {nombre: "Vanilla Sky", desc: "Perfume cálido con vainilla y almizcle.", precio: 49.99, img: "Vanilla Sky.jpg"},
+          {nombre: "Diamond Shine", desc: "Fragancia elegante con jazmín y ámbar blanco.", precio: 69.99, img: "Diamond Shine.jpg"},
+          {nombre: "Iron Steel", desc: "Aroma fuerte y moderno con especias exóticas.", precio: 79.99, img: "Iron Steel.jpg"},
+          {nombre: "Crystal Clear", desc: "Perfume ligero con frescura de bergamota y lavanda.", precio: 29.99, img: "Crystal Clear.jpg"},
+          {nombre: "Luxury Garden", desc: "Fragancia femenina con flores tropicales.", precio: 19.99, img: "Luxury Garden.jpeg"},
+          {nombre: "Dark Legend", desc: "Aroma amaderado con sándalo y cedro.", precio: 49.99, img: "Dark Legend.jpg"},
+          {nombre: "Morning Dew", desc: "Perfume fresco con notas de rocío y hierbas.", precio: 79.99, img: "Morning Dew.png"},
+          {nombre: "Queen’s Secret", desc: "Aroma sofisticado con almizcle blanco y lirio.", precio: 39.99, img: "Queen’s Secret.jpg"},
+          {nombre: "Urban Style", desc: "Fragancia moderna con cítricos y especias.", precio: 19.99, img: "Urban Style.jpg"},
+          {nombre: "Oriental Touch", desc: "Aroma cálido con especias orientales y incienso.", precio: 39.99, img: "Oriental Touch.jpg"},
+          {nombre: "Magic Night", desc: "Perfume sensual con frutos oscuros y cacao.", precio: 29.99, img: "Magic Night.jpg"},
+          {nombre: "Silver Storm", desc: "Fragancia fresca con notas de menta y vetiver.", precio: 59.99, img: "Silver Storm.jpg"},
+        ];
+
+        document.addEventListener("DOMContentLoaded", () => {
+          const grid = document.querySelector(".grid");
+          productos.forEach(p => {
+            const card = document.createElement("div");
+            card.className = "bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition";
+            card.innerHTML = `
+              <img src="img/productos/${p.img}" alt="${p.nombre}" class="w-full h-64 object-cover">
+              <div class="p-4 text-center">
+                <h3 class="text-xl font-semibold">${p.nombre}</h3>
+                <p class="text-gray-500">${p.desc}</p>
+                <p class="text-pink-600 font-bold mt-2">$${p.precio.toFixed(2)}</p>
+                <button class="mt-3 bg-pink-600 text-white px-4 py-2 rounded hover:bg-pink-700 transition">Agregar al carrito</button>
+              </div>`;
+            grid.appendChild(card);
+          });
+        });
+      </script>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-10">
+    <p>© 2025 AromaStore - Todos los derechos reservados</p>
+    <p class="mt-2"><i class="fa fa-envelope"></i> contacto@aromastore.com | <i class="fa fa-phone"></i> +593 964013983</p>
+  </footer>
+</body>
+</html>
